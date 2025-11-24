@@ -34,7 +34,8 @@
 
 ### 📊 Most Used Languages
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JyotiSaxena1&layout=compact&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JyotiSaxena1&layout=compact&theme=radical&hide=Jupyter%20Notebook" />
+
 </p>
 
 
