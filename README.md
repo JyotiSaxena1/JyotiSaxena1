@@ -39,10 +39,6 @@
 
 ---
 
-> ✅ More projects in my repositories — feel free to explore!
-
----
-
 ### 💬 Let’s Connect
 I’m open to collaborate on ML/Segmentation, Frontend/React or competitive programming challenges.  
 📫 Reach me anytime: “jyoti.230101064@iiitbh.ac.in”
@@ -82,6 +78,7 @@ Here are some ideas to get you started:
 - **Handwriting-to-Font Converter** — Upload handwriting → Generate font → Type in your own style  
 - **DSA & DP Roadmap** — A one-month & two-month study plan with daily goals  
 
+> ✅ More projects in my repositories — feel free to explore!
 
 ---�
 -->
