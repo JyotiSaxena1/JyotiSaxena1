@@ -4,7 +4,7 @@
 -->
 
 <h1 align="center">Hi 👋, I'm Jyoti Saxena</h1>
-<h3 align="center">Third-Year CS Student • C++ | Frontend (React) | ML Enthusiast</h3>
+<h3 align="center">Third-Year CS Student | Full-Stack Developer | AI/ML Enthusiast | Competitive Programmer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jyoti-saxena-b7ab73294/" target="_blank">
