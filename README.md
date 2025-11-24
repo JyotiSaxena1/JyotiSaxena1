@@ -32,10 +32,11 @@
   <img width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=JyotiSaxena1&theme=tokyonight" alt="GitHub streak" />
 </p>
 
-### 🧠 Top Languages
+### 📊 Most Used Languages
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JyotiSaxena1&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JyotiSaxena1&layout=compact&theme=radical" />
 </p>
+
 
 ---
 
